@@ -1,0 +1,64 @@
+class Bank
+{
+	void depo(){
+		System.out.println("using slips");
+	}
+}
+class Bank2 extends Bank
+{
+	void depo(){
+		System.out.println("using UPI");
+	}
+}
+//
+class Animal
+{
+	void dog(){
+		System.out.println("Normal Dog");
+	}
+}
+class Animal2 extends Animal
+{
+	void dog(){
+		System.out.println("Hybrid dog");
+	}
+}
+//
+class Swiggy
+{
+	void del(){
+		System.out.println("No Track");
+	}
+}
+class Swiggy2 extends Swiggy
+{
+	void del(){
+		System.out.println("We can trac");
+	}
+}
+//
+class Atm
+{
+	void noti(){
+		System.out.println("bill");
+	}
+}
+class Atm2 extends Atm
+{
+	void noti(){
+		System.out.println("Bill and MSg");
+	}
+}
+class Methoveri
+{
+	public static void main(String[] args){
+	Bank2 b2 = new Bank2();
+	b2.depo();
+	Animal2 a2 = new Animal2();
+	a2.dog();
+	Swiggy2 s2 = new Swiggy2();
+	s2.del();
+	Atm2 a1 = new Atm2();
+	a1.noti();
+	}
+}
